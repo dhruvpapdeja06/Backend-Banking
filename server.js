@@ -1,10 +1,11 @@
 
 //  start the server 
-
+require('dotenv').config()
 const app = require("./src/app")
 
+const connectTODB = require('./src/config/database')
 
-
+connectTODB();
 
 
 // server is running on port No - 3000
